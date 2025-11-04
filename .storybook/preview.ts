@@ -1,4 +1,5 @@
 import type { Preview } from "@storybook/react";
+// @ts-ignore - CSS import is valid in Vite
 import '../src/styles/globals.css';
 
 const preview: Preview = {

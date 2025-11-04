@@ -4,7 +4,7 @@ A production-ready, fully accessible Kanban board component built with React, Ty
 
 ## 🚀 Live Demo
 
-**Storybook:** [Will be added after deployment]
+**Storybook:** [kanban-component-sahilrafiq.vercel.app]
 
 ## ✨ Features
 
